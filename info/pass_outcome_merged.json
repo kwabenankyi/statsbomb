@@ -1,0 +1,8 @@
+[
+  {"id": 0, "name": "Complete"},
+  {"id": 1, "name": "Incomplete_In_Play"},
+  {"id": 2, "name": "Out"},
+  {"id": 3, "name": "Offside"},
+  {"id": 4, "name": "Injury_Clearance"},
+  {"id": 5, "name": "Unknown"}
+]

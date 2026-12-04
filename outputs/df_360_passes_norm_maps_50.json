@@ -1,0 +1,521 @@
+{
+  "NORM_SPEC": {
+    "linear": {
+      "location_x": {
+        "offset": 0.0,
+        "divisor": 120.0
+      },
+      "end_location_x": {
+        "offset": 0.0,
+        "divisor": 120.0
+      },
+      "visible_area_x_0": {
+        "offset": 0.0,
+        "divisor": 120.0
+      },
+      "visible_area_x_1": {
+        "offset": 0.0,
+        "divisor": 120.0
+      },
+      "visible_area_x_2": {
+        "offset": 0.0,
+        "divisor": 120.0
+      },
+      "visible_area_x_3": {
+        "offset": 0.0,
+        "divisor": 120.0
+      },
+      "visible_area_x_4": {
+        "offset": 0.0,
+        "divisor": 120.0
+      },
+      "visible_area_x_5": {
+        "offset": 0.0,
+        "divisor": 120.0
+      },
+      "visible_area_x_6": {
+        "offset": 0.0,
+        "divisor": 120.0
+      },
+      "visible_area_x_7": {
+        "offset": 0.0,
+        "divisor": 120.0
+      },
+      "freeze_frame_location_x_0": {
+        "offset": 0.0,
+        "divisor": 120.0
+      },
+      "freeze_frame_location_x_1": {
+        "offset": 0.0,
+        "divisor": 120.0
+      },
+      "freeze_frame_location_x_2": {
+        "offset": 0.0,
+        "divisor": 120.0
+      },
+      "freeze_frame_location_x_3": {
+        "offset": 0.0,
+        "divisor": 120.0
+      },
+      "freeze_frame_location_x_4": {
+        "offset": 0.0,
+        "divisor": 120.0
+      },
+      "freeze_frame_location_x_5": {
+        "offset": 0.0,
+        "divisor": 120.0
+      },
+      "freeze_frame_location_x_6": {
+        "offset": 0.0,
+        "divisor": 120.0
+      },
+      "freeze_frame_location_x_7": {
+        "offset": 0.0,
+        "divisor": 120.0
+      },
+      "freeze_frame_location_x_8": {
+        "offset": 0.0,
+        "divisor": 120.0
+      },
+      "freeze_frame_location_x_9": {
+        "offset": 0.0,
+        "divisor": 120.0
+      },
+      "freeze_frame_location_x_10": {
+        "offset": 0.0,
+        "divisor": 120.0
+      },
+      "freeze_frame_location_x_11": {
+        "offset": 0.0,
+        "divisor": 120.0
+      },
+      "freeze_frame_location_x_12": {
+        "offset": 0.0,
+        "divisor": 120.0
+      },
+      "freeze_frame_location_x_13": {
+        "offset": 0.0,
+        "divisor": 120.0
+      },
+      "freeze_frame_location_x_14": {
+        "offset": 0.0,
+        "divisor": 120.0
+      },
+      "freeze_frame_location_x_15": {
+        "offset": 0.0,
+        "divisor": 120.0
+      },
+      "freeze_frame_location_x_16": {
+        "offset": 0.0,
+        "divisor": 120.0
+      },
+      "freeze_frame_location_x_17": {
+        "offset": 0.0,
+        "divisor": 120.0
+      },
+      "freeze_frame_location_x_18": {
+        "offset": 0.0,
+        "divisor": 120.0
+      },
+      "freeze_frame_location_x_19": {
+        "offset": 0.0,
+        "divisor": 120.0
+      },
+      "freeze_frame_location_x_20": {
+        "offset": 0.0,
+        "divisor": 120.0
+      },
+      "freeze_frame_location_x_21": {
+        "offset": 0.0,
+        "divisor": 120.0
+      },
+      "location_y": {
+        "offset": 0.0,
+        "divisor": 80.0
+      },
+      "end_location_y": {
+        "offset": 0.0,
+        "divisor": 80.0
+      },
+      "visible_area_y_0": {
+        "offset": 0.0,
+        "divisor": 80.0
+      },
+      "visible_area_y_1": {
+        "offset": 0.0,
+        "divisor": 80.0
+      },
+      "visible_area_y_2": {
+        "offset": 0.0,
+        "divisor": 80.0
+      },
+      "visible_area_y_3": {
+        "offset": 0.0,
+        "divisor": 80.0
+      },
+      "visible_area_y_4": {
+        "offset": 0.0,
+        "divisor": 80.0
+      },
+      "visible_area_y_5": {
+        "offset": 0.0,
+        "divisor": 80.0
+      },
+      "visible_area_y_6": {
+        "offset": 0.0,
+        "divisor": 80.0
+      },
+      "visible_area_y_7": {
+        "offset": 0.0,
+        "divisor": 80.0
+      },
+      "freeze_frame_location_y_0": {
+        "offset": 0.0,
+        "divisor": 80.0
+      },
+      "freeze_frame_location_y_1": {
+        "offset": 0.0,
+        "divisor": 80.0
+      },
+      "freeze_frame_location_y_2": {
+        "offset": 0.0,
+        "divisor": 80.0
+      },
+      "freeze_frame_location_y_3": {
+        "offset": 0.0,
+        "divisor": 80.0
+      },
+      "freeze_frame_location_y_4": {
+        "offset": 0.0,
+        "divisor": 80.0
+      },
+      "freeze_frame_location_y_5": {
+        "offset": 0.0,
+        "divisor": 80.0
+      },
+      "freeze_frame_location_y_6": {
+        "offset": 0.0,
+        "divisor": 80.0
+      },
+      "freeze_frame_location_y_7": {
+        "offset": 0.0,
+        "divisor": 80.0
+      },
+      "freeze_frame_location_y_8": {
+        "offset": 0.0,
+        "divisor": 80.0
+      },
+      "freeze_frame_location_y_9": {
+        "offset": 0.0,
+        "divisor": 80.0
+      },
+      "freeze_frame_location_y_10": {
+        "offset": 0.0,
+        "divisor": 80.0
+      },
+      "freeze_frame_location_y_11": {
+        "offset": 0.0,
+        "divisor": 80.0
+      },
+      "freeze_frame_location_y_12": {
+        "offset": 0.0,
+        "divisor": 80.0
+      },
+      "freeze_frame_location_y_13": {
+        "offset": 0.0,
+        "divisor": 80.0
+      },
+      "freeze_frame_location_y_14": {
+        "offset": 0.0,
+        "divisor": 80.0
+      },
+      "freeze_frame_location_y_15": {
+        "offset": 0.0,
+        "divisor": 80.0
+      },
+      "freeze_frame_location_y_16": {
+        "offset": 0.0,
+        "divisor": 80.0
+      },
+      "freeze_frame_location_y_17": {
+        "offset": 0.0,
+        "divisor": 80.0
+      },
+      "freeze_frame_location_y_18": {
+        "offset": 0.0,
+        "divisor": 80.0
+      },
+      "freeze_frame_location_y_19": {
+        "offset": 0.0,
+        "divisor": 80.0
+      },
+      "freeze_frame_location_y_20": {
+        "offset": 0.0,
+        "divisor": 80.0
+      },
+      "freeze_frame_location_y_21": {
+        "offset": 0.0,
+        "divisor": 80.0
+      },
+      "pass_angle": {
+        "offset": 0.0,
+        "divisor": 3.1415927
+      },
+      "pass_length": {
+        "offset": 0.0,
+        "divisor": 144.222051
+      },
+      "visible_area_area": {
+        "offset": 0.0,
+        "divisor": 9600.0
+      },
+      "visible_area_centroid_x": {
+        "offset": 0.0,
+        "divisor": 120.0
+      },
+      "visible_area_centroid_y": {
+        "offset": 0.0,
+        "divisor": 80.0
+      },
+      "visible_area_n_points": {
+        "offset": 0.0,
+        "divisor": 8.0
+      },
+      "period": {
+        "offset": 1.0,
+        "divisor": 4.0
+      },
+      "millisecond": {
+        "offset": 0.0,
+        "divisor": 1000.0
+      },
+      "timestamp": {
+        "offset": 0.0,
+        "divisor": 2700.0,
+        "unit": "seconds"
+      },
+      "duration": {
+        "offset": 0.0,
+        "divisor": 4.567123,
+        "clip_max": 4.567123
+      }
+    },
+    "per_match_max": {
+      "possession": {
+        "3773497": 176,
+        "3802948": 156,
+        "3802837": 179,
+        "3844386": 186,
+        "3835322": 198,
+        "3773585": 177,
+        "3893798": 188,
+        "3869354": 180,
+        "3895302": 143,
+        "4020846": 232,
+        "3930167": 166,
+        "3895210": 156,
+        "3788754": 164,
+        "3895158": 172,
+        "3788758": 167,
+        "3788774": 175,
+        "3857292": 179,
+        "3902240": 288,
+        "3930184": 150,
+        "3893794": 176,
+        "3893809": 162,
+        "3893825": 216,
+        "3835334": 197,
+        "3869552": 150,
+        "3773593": 163,
+        "3895139": 148,
+        "3857271": 149,
+        "3938644": 153,
+        "4020077": 255,
+        "3837885": 179,
+        "3773415": 172,
+        "3869118": 153,
+        "4018356": 168,
+        "3893833": 191,
+        "3893813": 202,
+        "3773474": 198,
+        "3837954": 141,
+        "3998845": 164,
+        "3930171": 147,
+        "3895292": 166,
+        "3857284": 173,
+        "3998849": 168,
+        "3794690": 163,
+        "3893829": 184,
+        "3794686": 225,
+        "3835338": 183,
+        "3837827": 147,
+        "3788762": 164,
+        "3788742": 175,
+        "3893805": 187
+      },
+      "index": {
+        "3844386": 3195,
+        "3788754": 3828,
+        "3893798": 3007,
+        "3869552": 3549,
+        "3895292": 3841,
+        "3893805": 3761,
+        "3857271": 3647,
+        "3857292": 3867,
+        "3893833": 3270,
+        "3835334": 2933,
+        "3998845": 3536,
+        "3869354": 3237,
+        "3895158": 3864,
+        "3998849": 3180,
+        "3930171": 3879,
+        "3895139": 4366,
+        "3893829": 3208,
+        "3802837": 3746,
+        "3773593": 4340,
+        "3837885": 3518,
+        "3802948": 3584,
+        "3788762": 3651,
+        "3794690": 3097,
+        "3837827": 3777,
+        "3773474": 3953,
+        "3869118": 3503,
+        "3893813": 3237,
+        "3930167": 3717,
+        "3902240": 4592,
+        "3895302": 4221,
+        "3835338": 3490,
+        "3930184": 2951,
+        "3893825": 3259,
+        "4020846": 4828,
+        "3893794": 3537,
+        "3837954": 4604,
+        "3857284": 3715,
+        "3773415": 3965,
+        "3893809": 3115,
+        "3773497": 3989,
+        "4020077": 4364,
+        "4018356": 3677,
+        "3788742": 3486,
+        "3773585": 4211,
+        "3895210": 4891,
+        "3835322": 3170,
+        "3794686": 4856,
+        "3788758": 3335,
+        "3788774": 3673,
+        "3938644": 3657
+      }
+    },
+    "boolean_dtype": "Int8"
+  },
+  "per_match_max": {
+    "possession": {
+      "3773497": 176,
+      "3802948": 156,
+      "3802837": 179,
+      "3844386": 186,
+      "3835322": 198,
+      "3773585": 177,
+      "3893798": 188,
+      "3869354": 180,
+      "3895302": 143,
+      "4020846": 232,
+      "3930167": 166,
+      "3895210": 156,
+      "3788754": 164,
+      "3895158": 172,
+      "3788758": 167,
+      "3788774": 175,
+      "3857292": 179,
+      "3902240": 288,
+      "3930184": 150,
+      "3893794": 176,
+      "3893809": 162,
+      "3893825": 216,
+      "3835334": 197,
+      "3869552": 150,
+      "3773593": 163,
+      "3895139": 148,
+      "3857271": 149,
+      "3938644": 153,
+      "4020077": 255,
+      "3837885": 179,
+      "3773415": 172,
+      "3869118": 153,
+      "4018356": 168,
+      "3893833": 191,
+      "3893813": 202,
+      "3773474": 198,
+      "3837954": 141,
+      "3998845": 164,
+      "3930171": 147,
+      "3895292": 166,
+      "3857284": 173,
+      "3998849": 168,
+      "3794690": 163,
+      "3893829": 184,
+      "3794686": 225,
+      "3835338": 183,
+      "3837827": 147,
+      "3788762": 164,
+      "3788742": 175,
+      "3893805": 187
+    },
+    "index": {
+      "3844386": 3195,
+      "3788754": 3828,
+      "3893798": 3007,
+      "3869552": 3549,
+      "3895292": 3841,
+      "3893805": 3761,
+      "3857271": 3647,
+      "3857292": 3867,
+      "3893833": 3270,
+      "3835334": 2933,
+      "3998845": 3536,
+      "3869354": 3237,
+      "3895158": 3864,
+      "3998849": 3180,
+      "3930171": 3879,
+      "3895139": 4366,
+      "3893829": 3208,
+      "3802837": 3746,
+      "3773593": 4340,
+      "3837885": 3518,
+      "3802948": 3584,
+      "3788762": 3651,
+      "3794690": 3097,
+      "3837827": 3777,
+      "3773474": 3953,
+      "3869118": 3503,
+      "3893813": 3237,
+      "3930167": 3717,
+      "3902240": 4592,
+      "3895302": 4221,
+      "3835338": 3490,
+      "3930184": 2951,
+      "3893825": 3259,
+      "4020846": 4828,
+      "3893794": 3537,
+      "3837954": 4604,
+      "3857284": 3715,
+      "3773415": 3965,
+      "3893809": 3115,
+      "3773497": 3989,
+      "4020077": 4364,
+      "4018356": 3677,
+      "3788742": 3486,
+      "3773585": 4211,
+      "3895210": 4891,
+      "3835322": 3170,
+      "3794686": 4856,
+      "3788758": 3335,
+      "3788774": 3673,
+      "3938644": 3657
+    }
+  },
+  "boolean": {
+    "0": false,
+    "1": true
+  }
+}

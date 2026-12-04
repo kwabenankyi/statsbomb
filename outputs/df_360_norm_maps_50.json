@@ -1,0 +1,918 @@
+{
+  "NORM_SPEC": {
+    "linear": {
+      "location_x": {
+        "offset": 0.0,
+        "divisor": 120.0
+      },
+      "end_location_x": {
+        "offset": 0.0,
+        "divisor": 120.0
+      },
+      "visible_area_x_0": {
+        "offset": 0.0,
+        "divisor": 120.0
+      },
+      "visible_area_x_1": {
+        "offset": 0.0,
+        "divisor": 120.0
+      },
+      "visible_area_x_2": {
+        "offset": 0.0,
+        "divisor": 120.0
+      },
+      "visible_area_x_3": {
+        "offset": 0.0,
+        "divisor": 120.0
+      },
+      "freeze_frame_location_x_0": {
+        "offset": 0.0,
+        "divisor": 120.0
+      },
+      "freeze_frame_location_x_1": {
+        "offset": 0.0,
+        "divisor": 120.0
+      },
+      "freeze_frame_location_x_2": {
+        "offset": 0.0,
+        "divisor": 120.0
+      },
+      "freeze_frame_location_x_3": {
+        "offset": 0.0,
+        "divisor": 120.0
+      },
+      "freeze_frame_location_x_4": {
+        "offset": 0.0,
+        "divisor": 120.0
+      },
+      "freeze_frame_location_x_5": {
+        "offset": 0.0,
+        "divisor": 120.0
+      },
+      "freeze_frame_location_x_6": {
+        "offset": 0.0,
+        "divisor": 120.0
+      },
+      "freeze_frame_location_x_7": {
+        "offset": 0.0,
+        "divisor": 120.0
+      },
+      "freeze_frame_location_x_8": {
+        "offset": 0.0,
+        "divisor": 120.0
+      },
+      "freeze_frame_location_x_9": {
+        "offset": 0.0,
+        "divisor": 120.0
+      },
+      "freeze_frame_location_x_10": {
+        "offset": 0.0,
+        "divisor": 120.0
+      },
+      "freeze_frame_location_x_11": {
+        "offset": 0.0,
+        "divisor": 120.0
+      },
+      "freeze_frame_location_x_12": {
+        "offset": 0.0,
+        "divisor": 120.0
+      },
+      "freeze_frame_location_x_13": {
+        "offset": 0.0,
+        "divisor": 120.0
+      },
+      "freeze_frame_location_x_14": {
+        "offset": 0.0,
+        "divisor": 120.0
+      },
+      "freeze_frame_location_x_15": {
+        "offset": 0.0,
+        "divisor": 120.0
+      },
+      "freeze_frame_location_x_16": {
+        "offset": 0.0,
+        "divisor": 120.0
+      },
+      "freeze_frame_location_x_17": {
+        "offset": 0.0,
+        "divisor": 120.0
+      },
+      "freeze_frame_location_x_18": {
+        "offset": 0.0,
+        "divisor": 120.0
+      },
+      "freeze_frame_location_x_19": {
+        "offset": 0.0,
+        "divisor": 120.0
+      },
+      "freeze_frame_location_x_20": {
+        "offset": 0.0,
+        "divisor": 120.0
+      },
+      "freeze_frame_location_x_21": {
+        "offset": 0.0,
+        "divisor": 120.0
+      },
+      "location_y": {
+        "offset": 0.0,
+        "divisor": 80.0
+      },
+      "end_location_y": {
+        "offset": 0.0,
+        "divisor": 80.0
+      },
+      "visible_area_y_0": {
+        "offset": 0.0,
+        "divisor": 80.0
+      },
+      "visible_area_y_1": {
+        "offset": 0.0,
+        "divisor": 80.0
+      },
+      "visible_area_y_2": {
+        "offset": 0.0,
+        "divisor": 80.0
+      },
+      "visible_area_y_3": {
+        "offset": 0.0,
+        "divisor": 80.0
+      },
+      "freeze_frame_location_y_0": {
+        "offset": 0.0,
+        "divisor": 80.0
+      },
+      "freeze_frame_location_y_1": {
+        "offset": 0.0,
+        "divisor": 80.0
+      },
+      "freeze_frame_location_y_2": {
+        "offset": 0.0,
+        "divisor": 80.0
+      },
+      "freeze_frame_location_y_3": {
+        "offset": 0.0,
+        "divisor": 80.0
+      },
+      "freeze_frame_location_y_4": {
+        "offset": 0.0,
+        "divisor": 80.0
+      },
+      "freeze_frame_location_y_5": {
+        "offset": 0.0,
+        "divisor": 80.0
+      },
+      "freeze_frame_location_y_6": {
+        "offset": 0.0,
+        "divisor": 80.0
+      },
+      "freeze_frame_location_y_7": {
+        "offset": 0.0,
+        "divisor": 80.0
+      },
+      "freeze_frame_location_y_8": {
+        "offset": 0.0,
+        "divisor": 80.0
+      },
+      "freeze_frame_location_y_9": {
+        "offset": 0.0,
+        "divisor": 80.0
+      },
+      "freeze_frame_location_y_10": {
+        "offset": 0.0,
+        "divisor": 80.0
+      },
+      "freeze_frame_location_y_11": {
+        "offset": 0.0,
+        "divisor": 80.0
+      },
+      "freeze_frame_location_y_12": {
+        "offset": 0.0,
+        "divisor": 80.0
+      },
+      "freeze_frame_location_y_13": {
+        "offset": 0.0,
+        "divisor": 80.0
+      },
+      "freeze_frame_location_y_14": {
+        "offset": 0.0,
+        "divisor": 80.0
+      },
+      "freeze_frame_location_y_15": {
+        "offset": 0.0,
+        "divisor": 80.0
+      },
+      "freeze_frame_location_y_16": {
+        "offset": 0.0,
+        "divisor": 80.0
+      },
+      "freeze_frame_location_y_17": {
+        "offset": 0.0,
+        "divisor": 80.0
+      },
+      "freeze_frame_location_y_18": {
+        "offset": 0.0,
+        "divisor": 80.0
+      },
+      "freeze_frame_location_y_19": {
+        "offset": 0.0,
+        "divisor": 80.0
+      },
+      "freeze_frame_location_y_20": {
+        "offset": 0.0,
+        "divisor": 80.0
+      },
+      "freeze_frame_location_y_21": {
+        "offset": 0.0,
+        "divisor": 80.0
+      },
+      "pass_angle": {
+        "offset": 0.0,
+        "divisor": 3.1415927
+      },
+      "pass_length": {
+        "offset": 0.0,
+        "divisor": 144.222051
+      },
+      "position": {
+        "offset": 0.0,
+        "divisor": 25.0
+      },
+      "play_pattern": {
+        "offset": 0.0,
+        "divisor": 9.0
+      },
+      "pass_height": {
+        "offset": 0.0,
+        "divisor": 3.0
+      },
+      "goalkeeper_position": {
+        "offset": 41.0,
+        "divisor": 3.0
+      },
+      "foul_committed_card": {
+        "offset": 64.0,
+        "divisor": 3.0
+      },
+      "bad_behaviour_card": {
+        "offset": 64.0,
+        "divisor": 3.0
+      },
+      "outcome": {
+        "offset": 0.0,
+        "divisor": 117.0
+      },
+      "action_type": {
+        "offset": 0.0,
+        "divisor": 114.0
+      },
+      "technique": {
+        "offset": 0.0,
+        "divisor": 108.0
+      },
+      "body_part": {
+        "offset": 0.0,
+        "divisor": 106.0
+      },
+      "type": {
+        "offset": 0.0,
+        "divisor": 43.0
+      },
+      "period": {
+        "offset": 1.0,
+        "divisor": 4.0
+      },
+      "millisecond": {
+        "offset": 0.0,
+        "divisor": 1000.0
+      },
+      "timestamp": {
+        "offset": 0.0,
+        "divisor": 2700.0,
+        "unit": "seconds"
+      },
+      "duration": {
+        "offset": 0.0,
+        "divisor": 5.778255,
+        "clip_max": 5.778255
+      }
+    },
+    "per_match_max": {
+      "possession": {
+        "3835338": 183,
+        "3930171": 147,
+        "3893833": 191,
+        "3869552": 150,
+        "3773474": 198,
+        "3895292": 166,
+        "3893829": 184,
+        "3835334": 197,
+        "3902240": 288,
+        "3857284": 173,
+        "3788758": 167,
+        "3788742": 175,
+        "3998845": 164,
+        "3773497": 176,
+        "3895139": 148,
+        "3938644": 153,
+        "3788754": 164,
+        "4018356": 168,
+        "3930184": 150,
+        "3869118": 153,
+        "3835322": 198,
+        "3857292": 179,
+        "3837827": 147,
+        "3893794": 176,
+        "3788762": 164,
+        "4020077": 255,
+        "3773585": 177,
+        "3893813": 202,
+        "3998849": 168,
+        "3895158": 172,
+        "3837954": 141,
+        "4020846": 232,
+        "3930167": 166,
+        "3893805": 187,
+        "3788774": 175,
+        "3802837": 179,
+        "3802948": 156,
+        "3893798": 188,
+        "3794690": 163,
+        "3895302": 143,
+        "3857271": 149,
+        "3773593": 163,
+        "3893809": 162,
+        "3844386": 186,
+        "3869354": 180,
+        "3895210": 156,
+        "3773415": 172,
+        "3837885": 179,
+        "3794686": 225,
+        "3893825": 216
+      },
+      "index": {
+        "3857292": 3867,
+        "3869552": 3549,
+        "3835322": 3170,
+        "4018356": 3677,
+        "3869118": 3503,
+        "3837827": 3777,
+        "3794690": 3097,
+        "3895302": 4221,
+        "3773585": 4211,
+        "3788762": 3651,
+        "3895158": 3864,
+        "3930184": 2951,
+        "3857284": 3715,
+        "3869354": 3237,
+        "3895210": 4891,
+        "3893829": 3208,
+        "3893794": 3537,
+        "3788742": 3486,
+        "3837954": 4604,
+        "3773474": 3953,
+        "3893805": 3761,
+        "3930171": 3879,
+        "3893813": 3237,
+        "3844386": 3195,
+        "3788758": 3335,
+        "3835334": 2933,
+        "3802948": 3584,
+        "3893809": 3115,
+        "4020077": 4364,
+        "3788754": 3828,
+        "3773497": 3989,
+        "3895139": 4366,
+        "3893798": 3007,
+        "3998845": 3536,
+        "3893833": 3270,
+        "3794686": 4856,
+        "3788774": 3673,
+        "3857271": 3647,
+        "3902240": 4592,
+        "3893825": 3259,
+        "3930167": 3717,
+        "3802837": 3746,
+        "3938644": 3657,
+        "3895292": 3841,
+        "3998849": 3180,
+        "3773415": 3965,
+        "3835338": 3490,
+        "3773593": 4340,
+        "3837885": 3518,
+        "4020846": 4828
+      }
+    },
+    "boolean_dtype": "Int8"
+  },
+  "discrete": {
+    "position": {
+      "map": {
+        "0.88": 22,
+        "0.28": 7,
+        "0.6": 15,
+        "0.84": 21,
+        "0.64": 16,
+        "0.68": 17,
+        "0.36": 9,
+        "0.48": 12,
+        "0.92": 23,
+        "0.4": 10,
+        "0.24": 6,
+        "0.32": 8,
+        "0.52": 13,
+        "0.44": 11,
+        "0.08": 2,
+        "0.2": 5,
+        "0.12": 3,
+        "0.8": 20,
+        "0.04": 1,
+        "0.96": 24,
+        "0.76": 19,
+        "0.16": 4,
+        "0.72": 18
+      },
+      "names": {
+        "1": "Goalkeeper",
+        "2": "Right Back",
+        "3": "Right Center Back",
+        "4": "Center Back",
+        "5": "Left Center Back",
+        "6": "Left Back",
+        "7": "Right Wing Back",
+        "8": "Left Wing Back",
+        "9": "Right Defensive Midfield",
+        "10": "Center Defensive Midfield",
+        "11": "Left Defensive Midfield",
+        "12": "Right Midfield",
+        "13": "Right Center Midfield",
+        "14": "Center Midfield",
+        "15": "Left Center Midfield",
+        "16": "Left Midfield",
+        "17": "Right Wing",
+        "18": "Right Attacking Midfield",
+        "19": "Center Attacking Midfield",
+        "20": "Left Attacking Midfield",
+        "21": "Left Wing",
+        "22": "Right Center Forward",
+        "23": "Striker",
+        "24": "Left Center Forward",
+        "25": "Secondary Striker"
+      }
+    },
+    "play_pattern": {
+      "map": {
+        "1.0": 9,
+        "0.444444": 4,
+        "0.888889": 8,
+        "0.777778": 7,
+        "0.111111": 1,
+        "0.666667": 6,
+        "0.222222": 2,
+        "0.555556": 5,
+        "0.333333": 3
+      },
+      "names": {
+        "1": "Regular Play",
+        "2": "From Corner",
+        "3": "From Free Kick",
+        "4": "From Throw In",
+        "5": "Other",
+        "6": "From Counter",
+        "7": "From Goal Kick",
+        "8": "From Keeper",
+        "9": "From Kick Off"
+      }
+    },
+    "pass_height": {
+      "map": {
+        "0.333333": 1,
+        "0.666667": 2,
+        "1.0": 3
+      },
+      "names": {
+        "1": "Ground Pass",
+        "2": "Low Pass",
+        "3": "High Pass"
+      }
+    },
+    "goalkeeper_position": {
+      "map": {
+        "1.0": 44,
+        "0.333333": 42,
+        "0.666667": 43
+      },
+      "names": {
+        "42": "Moving",
+        "43": "Prone",
+        "44": "Set"
+      }
+    },
+    "foul_committed_card": {
+      "map": {
+        "1.0": 67,
+        "0.333333": 65,
+        "0.666667": 66
+      },
+      "names": {
+        "65": "Yellow Card",
+        "66": "Second Yellow",
+        "67": "Red Card"
+      }
+    },
+    "bad_behaviour_card": {
+      "map": {},
+      "names": {
+        "65": "Yellow Card",
+        "66": "Second Yellow",
+        "67": "Red Card"
+      }
+    },
+    "outcome": {
+      "map": {
+        "0.982906": 115,
+        "0.991453": 116,
+        "0.641026": 75,
+        "0.119658": 14,
+        "0.008547": 1,
+        "0.65812": 77,
+        "0.410256": 48,
+        "0.401709": 47,
+        "0.42735": 50,
+        "0.145299": 17,
+        "0.846154": 99,
+        "0.136752": 16,
+        "0.418803": 49,
+        "0.478632": 56,
+        "0.017094": 2,
+        "0.452991": 53,
+        "0.470085": 55,
+        "0.111111": 13,
+        "0.649573": 76,
+        "0.128205": 15,
+        "1.0": 117,
+        "0.076923": 9,
+        "0.504274": 59,
+        "0.495726": 58,
+        "0.854701": 100,
+        "0.863248": 101,
+        "0.444444": 52,
+        "0.025641": 3,
+        "0.068376": 8,
+        "0.820513": 96,
+        "0.034188": 4,
+        "0.632479": 74,
+        "0.837607": 98,
+        "0.82906": 97
+      },
+      "names": {
+        "1": "Lost",
+        "4": "Won",
+        "8": "Complete",
+        "9": "Incomplete",
+        "13": "Lost In Play",
+        "14": "Lost Out",
+        "15": "Success",
+        "16": "Success In Play",
+        "17": "Success Out",
+        "47": "Claim",
+        "48": "Clear",
+        "49": "Collected Twice",
+        "50": "Fail",
+        "51": "In Play",
+        "52": "In Play Danger",
+        "53": "In Play Safe",
+        "55": "No Touch",
+        "56": "Saved Twice",
+        "58": "Touched In",
+        "59": "Touched Out",
+        "74": "Injury Clearance",
+        "75": "Out",
+        "76": "Pass Offside",
+        "77": "Unknown",
+        "96": "Blocked",
+        "97": "Goal",
+        "98": "Off T",
+        "99": "Post",
+        "100": "Saved",
+        "101": "Wayward",
+        "102": "Injury",
+        "103": "Tactical",
+        "108": "Won",
+        "109": "Lost",
+        "115": "Saved Off T",
+        "116": "Saved To Post",
+        "117": "Punched Out",
+        "147": "Success To Team",
+        "148": "Success To Opposition"
+      }
+    },
+    "action_type": {
+      "map": {
+        "0.578947": 66,
+        "0.22807": 26,
+        "0.77193": 88,
+        "0.298246": 34,
+        "0.535088": 61,
+        "0.184211": 21,
+        "0.245614": 28,
+        "0.570175": 65,
+        "0.201754": 23,
+        "0.219298": 25,
+        "0.192982": 22,
+        "0.087719": 10,
+        "0.54386": 62,
+        "0.587719": 67,
+        "0.561404": 64,
+        "0.289474": 33,
+        "0.210526": 24,
+        "0.236842": 27,
+        "0.096491": 11,
+        "0.280702": 32,
+        "1.0": 114,
+        "0.166667": 19,
+        "0.991228": 113,
+        "0.763158": 87,
+        "0.254386": 29,
+        "0.263158": 30,
+        "0.552632": 63
+      },
+      "names": {
+        "10": "Aerial Lost",
+        "11": "Tackle",
+        "19": "6 Seconds",
+        "20": "Backpass Pick",
+        "21": "Dangerous Play",
+        "22": "Dive",
+        "23": "Foul Out",
+        "24": "Handball",
+        "25": "Collected",
+        "26": "Goal Conceded",
+        "27": "Keeper Sweeper",
+        "28": "Penalty Conceded",
+        "29": "Penalty Saved",
+        "30": "Punch",
+        "31": "Save",
+        "32": "Shot Faced",
+        "33": "Shot Saved",
+        "34": "Smother",
+        "61": "Corner",
+        "62": "Free Kick",
+        "63": "Goal Kick",
+        "64": "Interception",
+        "65": "Kick Off",
+        "66": "Recovery",
+        "67": "Throw-in",
+        "87": "Open Play",
+        "88": "Penalty",
+        "109": "Penalty Saved To Post",
+        "110": "Saved To Post",
+        "113": "Shot Saved Off T",
+        "114": "Shot Saved To Post"
+      }
+    },
+    "technique": {
+      "map": {
+        "0.425926": 46,
+        "1.0": 108,
+        "0.842593": 91,
+        "0.990741": 107,
+        "0.833333": 90,
+        "0.87963": 95,
+        "0.861111": 93,
+        "0.416667": 45,
+        "0.962963": 104,
+        "0.824074": 89,
+        "0.87037": 94,
+        "0.851852": 92,
+        "0.972222": 105
+      },
+      "names": {
+        "45": "Diving",
+        "46": "Standing",
+        "89": "Backheel",
+        "90": "Diving Header",
+        "91": "Half Volley",
+        "92": "Lob",
+        "93": "Normal",
+        "94": "Overhead Kick",
+        "95": "Volley",
+        "104": "Inswinging",
+        "105": "Outswinging",
+        "107": "Straight",
+        "108": "Through Ball"
+      }
+    },
+    "body_part": {
+      "map": {
+        "0.349057": 37,
+        "0.377358": 40,
+        "1.0": 106,
+        "0.358491": 38,
+        "0.650943": 69,
+        "0.641509": 68,
+        "0.330189": 35,
+        "0.367925": 39,
+        "0.386792": 41,
+        "0.660377": 70,
+        "0.339623": 36
+      },
+      "names": {
+        "35": "Both Hands",
+        "36": "Chest",
+        "37": "Head",
+        "38": "Left Foot",
+        "39": "Left Hand",
+        "40": "Other / Right Foot",
+        "41": "Right Hand",
+        "68": "Drop Kick",
+        "69": "Keeper Arm",
+        "70": "Right Foot / Other",
+        "106": "No Touch"
+      }
+    },
+    "type": {
+      "map": {
+        "0.488372": 21,
+        "0.186047": 8,
+        "0.534884": 23,
+        "0.511628": 22,
+        "0.883721": 38,
+        "0.232558": 10,
+        "0.976744": 42,
+        "0.860465": 37,
+        "0.395349": 17,
+        "0.209302": 9,
+        "0.581395": 25,
+        "0.651163": 28,
+        "0.906977": 39,
+        "0.465116": 20,
+        "0.069767": 3,
+        "0.953488": 41,
+        "0.325581": 14,
+        "0.093023": 4,
+        "0.767442": 33,
+        "0.046512": 2,
+        "0.697674": 30,
+        "1.0": 43,
+        "0.372093": 16,
+        "0.139535": 6
+      },
+      "names": {
+        "2": "Ball Recovery",
+        "3": "Dispossessed",
+        "4": "Duel",
+        "5": "Camera On",
+        "6": "Block",
+        "8": "Offside",
+        "9": "Clearance",
+        "10": "Interception",
+        "14": "Dribble",
+        "16": "Shot",
+        "17": "Pressure",
+        "18": "Half Start",
+        "19": "Substitution",
+        "20": "Own Goal Against",
+        "21": "Foul Won",
+        "22": "Foul Committed",
+        "23": "Goal Keeper",
+        "24": "Bad Behaviour",
+        "25": "Own Goal For",
+        "26": "Player On",
+        "27": "Player Off",
+        "28": "Shield",
+        "30": "Pass",
+        "33": "50/50",
+        "34": "Half End",
+        "35": "Starting XI",
+        "36": "Tactical Shift",
+        "37": "Error",
+        "38": "Miscontrol",
+        "39": "Dribbled Past",
+        "40": "Injury Stoppage",
+        "41": "Referee Ball-Drop",
+        "42": "Ball Receipt",
+        "43": "Carry"
+      }
+    },
+    "period": {
+      "map": {
+        "0.25": 2,
+        "0.0": 1,
+        "0.5": 3,
+        "1.0": 5,
+        "0.75": 4
+      },
+      "names": {}
+    }
+  },
+  "per_match_max": {
+    "possession": {
+      "3835338": 183,
+      "3930171": 147,
+      "3893833": 191,
+      "3869552": 150,
+      "3773474": 198,
+      "3895292": 166,
+      "3893829": 184,
+      "3835334": 197,
+      "3902240": 288,
+      "3857284": 173,
+      "3788758": 167,
+      "3788742": 175,
+      "3998845": 164,
+      "3773497": 176,
+      "3895139": 148,
+      "3938644": 153,
+      "3788754": 164,
+      "4018356": 168,
+      "3930184": 150,
+      "3869118": 153,
+      "3835322": 198,
+      "3857292": 179,
+      "3837827": 147,
+      "3893794": 176,
+      "3788762": 164,
+      "4020077": 255,
+      "3773585": 177,
+      "3893813": 202,
+      "3998849": 168,
+      "3895158": 172,
+      "3837954": 141,
+      "4020846": 232,
+      "3930167": 166,
+      "3893805": 187,
+      "3788774": 175,
+      "3802837": 179,
+      "3802948": 156,
+      "3893798": 188,
+      "3794690": 163,
+      "3895302": 143,
+      "3857271": 149,
+      "3773593": 163,
+      "3893809": 162,
+      "3844386": 186,
+      "3869354": 180,
+      "3895210": 156,
+      "3773415": 172,
+      "3837885": 179,
+      "3794686": 225,
+      "3893825": 216
+    },
+    "index": {
+      "3857292": 3867,
+      "3869552": 3549,
+      "3835322": 3170,
+      "4018356": 3677,
+      "3869118": 3503,
+      "3837827": 3777,
+      "3794690": 3097,
+      "3895302": 4221,
+      "3773585": 4211,
+      "3788762": 3651,
+      "3895158": 3864,
+      "3930184": 2951,
+      "3857284": 3715,
+      "3869354": 3237,
+      "3895210": 4891,
+      "3893829": 3208,
+      "3893794": 3537,
+      "3788742": 3486,
+      "3837954": 4604,
+      "3773474": 3953,
+      "3893805": 3761,
+      "3930171": 3879,
+      "3893813": 3237,
+      "3844386": 3195,
+      "3788758": 3335,
+      "3835334": 2933,
+      "3802948": 3584,
+      "3893809": 3115,
+      "4020077": 4364,
+      "3788754": 3828,
+      "3773497": 3989,
+      "3895139": 4366,
+      "3893798": 3007,
+      "3998845": 3536,
+      "3893833": 3270,
+      "3794686": 4856,
+      "3788774": 3673,
+      "3857271": 3647,
+      "3902240": 4592,
+      "3893825": 3259,
+      "3930167": 3717,
+      "3802837": 3746,
+      "3938644": 3657,
+      "3895292": 3841,
+      "3998849": 3180,
+      "3773415": 3965,
+      "3835338": 3490,
+      "3773593": 4340,
+      "3837885": 3518,
+      "4020846": 4828
+    }
+  },
+  "boolean": {
+    "0": false,
+    "1": true
+  }
+}
