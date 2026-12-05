@@ -1,7 +1,7 @@
 import torch
 import torch.nn as nn
 import torch.nn.functional as F
-from torch_geometric.nn import NNConv, global_add_pool
+from torch_geometric.nn import NNConv, global_mean_pool
 
 class MyGraphNN(nn.Module):
     def __init__(
@@ -22,22 +22,17 @@ class MyGraphNN(nn.Module):
         edge_network_2 = nn.Sequential(
             nn.Linear(edge_dim, hidden_dim * hidden_dim),
         )
-        edge_network_3 = nn.Sequential(
-            nn.Linear(edge_dim, hidden_dim * hidden_dim),
-        )
 
-        self.conv1 = NNConv(input_dim, hidden_dim, edge_network_1, aggr="sum")
-        self.conv2 = NNConv(hidden_dim, hidden_dim, edge_network_2, aggr="sum")
-        self.conv3 = NNConv(hidden_dim, hidden_dim, edge_network_3, aggr="sum")
+        self.conv1 = NNConv(input_dim, hidden_dim, edge_network_1, aggr="mean")
+        self.conv2 = NNConv(hidden_dim, hidden_dim, edge_network_2, aggr="mean")
 
         self.node_norm1 = nn.LayerNorm(hidden_dim)
         self.node_norm2 = nn.LayerNorm(hidden_dim)
-        self.node_norm3 = nn.LayerNorm(hidden_dim)
 
         combined_dim = hidden_dim + graph_dim
         self.graph_mlp = nn.Sequential(
             nn.Linear(combined_dim, hidden_dim),
-            nn.Softmax(dim=1),
+            nn.LeakyReLU(negative_slope=0.01),
             nn.LayerNorm(hidden_dim),
         )
 
@@ -58,13 +53,12 @@ class MyGraphNN(nn.Module):
         )
 
         x = self.conv1(x, edge_index, edge_attr)
-        x = self.node_norm1(F.softmax(x))
-        x = self.conv2(x, edge_index, edge_attr)
-        x = self.node_norm2(F.softmax(x))
-        x = self.conv3(x, edge_index, edge_attr)
-        x = self.node_norm3(F.softmax(x))
+        x = self.node_norm1(F.leaky_relu(x, negative_slope=0.01))
 
-        graph_embedding = global_add_pool(x, batch)
+        x = self.conv2(x, edge_index, edge_attr)
+        x = self.node_norm2(F.leaky_relu(x, negative_slope=0.01))
+
+        graph_embedding = global_mean_pool(x, batch)
         graph_embedding = torch.cat([graph_embedding, data.graph_attr], dim=1)
         graph_embedding = self.graph_mlp(graph_embedding)
 
